@@ -1,0 +1,17 @@
+{
+  "name": "ddd-nodejs",
+  "version": "1.0.0",
+  "description": "DDD framework and demo application in Node.js",
+  "type": "commonjs",
+  "main": "demo/bootstrap/server.js",
+  "scripts": {
+    "start": "node demo/bootstrap/server.js",
+    "test": "node --test demo/bootstrap/__tests__/ProductAppServiceTest.test.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
